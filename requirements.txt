@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+paho-mqtt
+pymongo
+scikit-learn
+pandas
+numpy
+sendgrid
+twilio
+python-dotenv
+joblib
